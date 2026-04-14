@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Traitement d'image</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🖥️ Traitement d’image avec Python</h1>
+
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="historique.html">Historique</a>
+        <a href="capteur.html">Capteur</a>
+        <a href="traitement.html">Traitement</a>
+        <a href="exif.html">EXIF</a>
+    </nav>
+</header>
+
+<main>
+
+<section>
+    <h2>🧠 Introduction</h2>
+    <p>
+        Le traitement d’image consiste à modifier une image grâce à un programme.
+        Avec Python, il est possible de travailler directement sur les pixels d’une image.
+    </p>
+</section>
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Image centrée</title>
+</head>
+<body style="text-align: center;">
+
+    <img src="image4.jpg" alt="Photo"
+         style="width: 400px; border: 5px solid black;">
+
+</body>
+</html>
+
+<section>
+    <h2>📍 Les coordonnées des pixels</h2>
+    <p>
+        Chaque pixel possède des coordonnées (x ; y).
+        Le point (0 ; 0) se trouve en haut à gauche de l’image.
+    </p>
+
+    <ul>
+        <li>x représente la largeur</li>
+        <li>y représente la hauteur</li>
+    </ul>
+
+    <ol>
+        <li>Image 800x600</li>
+        <li>Centre : (400 ; 300)</li>
+        <li>Coin haut gauche : (0 ; 0)</li>
+    </ol>
+</section>
+
+<section>
+    <h2>🎨 Les couleurs RGB</h2>
+    <p>
+        Chaque pixel contient trois valeurs : rouge, vert et bleu.
+    </p>
+
+    <ul>
+        <li>(255, 0, 0) : rouge</li>
+        <li>(0, 255, 0) : vert</li>
+        <li>(0, 0, 255) : bleu</li>
+    </ul>
+</section>
+
+<section>
+    <h2>⚙️ Manipulation avec Python</h2>
+    <p>
+        On peut modifier les pixels pour transformer une image :
+    </p>
+
+    <ul>
+        <li>Mettre en noir et blanc</li>
+        <li>Changer les couleurs</li>
+        <li>Créer des effets visuels</li>
+    </ul>
+
+    <p>
+        Exemple de code Python :
+    </p>
+
+    <pre>
+from PIL import Image
+image = Image.open("pomme.jpg")
+pixels = image.load()
+pixels[100,100] = (255,0,0)
+image.save("modifie.jpg")
+    </pre>
+</section>
+
+<section>
+    <h2>📊 Tableau de comparaison</h2>
+
+    <table border="1">
+        <tr>
+            <th>Action</th>
+            <th>Description</th>
+            <th>Résultat</th>
+        </tr>
+        <tr>
+            <td>Lecture pixel</td>
+            <td>Récupérer RGB</td>
+            <td>Connaître la couleur</td>
+        </tr>
+        <tr>
+            <td>Modification</td>
+            <td>Changer RGB</td>
+            <td>Modifier l’image</td>
+        </tr>
+        <tr>
+            <td>Noir et blanc</td>
+            <td>Moyenne des couleurs</td>
+            <td>Image grise</td>
+        </tr>
+    </table>
+</section>
+
+        <!-- VIDÉO -->
+        <h2>Vidéo sur les capteurs</h2>
+        <p>Voici une vidéo pour mieux comprendre le fonctionnement des capteurs :</p>
+        <div style="text-align:center;">
+            <video width="560" height="315" controls style="border: 3px solid #f5a623; border-radius:5px;">
+                <source src="video.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture vidéo.
+            </video>
+        </div>
+
+<section>
+    <h2>✅ Conclusion</h2>
+    <p>
+        Le traitement d’image permet de modifier une image en manipulant les pixels.
+        C’est une technique importante en informatique.
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 - projet snt Site sur la photographie numérique par Mahdi Blibech 2nd 6</p>
+</footer>
+
+</body>
+</html>

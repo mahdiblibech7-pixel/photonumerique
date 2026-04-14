@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Métadonnées EXIF</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>📊 Les métadonnées EXIF</h1>
+
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="historique.html">Historique</a>
+        <a href="capteur.html">Capteur</a>
+        <a href="traitement.html">Traitement</a>
+        <a href="exif.html">EXIF</a>
+    </nav>
+</header>
+
+<main>
+
+<section>
+    <h2>🧠 Introduction</h2>
+    <p>
+        Une image numérique ne contient pas seulement une photo.
+        Elle contient aussi des informations appelées <strong>métadonnées</strong>.
+        Ces informations sont regroupées dans un format appelé EXIF.
+    </p>
+</section>
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Image centrée</title>
+</head>
+<body style="text-align: center;">
+
+    <img src="image5.jpg" alt="Photo"
+         style="width: 400px; border: 5px solid black;">
+
+</body>
+</html>
+
+<section>
+    <h2>📌 Qu’est-ce que l’EXIF ?</h2>
+    <p>
+        EXIF signifie <strong>Exchangeable Image File Format</strong>.
+        Ce sont des données enregistrées automatiquement par l’appareil photo.
+    </p>
+
+    <ul>
+        <li>Date et heure de la photo</li>
+        <li>Modèle de l’appareil</li>
+        <li>Réglages (ISO, ouverture, vitesse)</li>
+        <li>Localisation GPS (si activée)</li>
+    </ul>
+
+    <ol>
+        <li>Prise de photo</li>
+        <li>Enregistrement des données</li>
+        <li>Stockage dans le fichier</li>
+    </ol>
+</section>
+
+<section>
+    <h2>⚙️ À quoi servent les métadonnées ?</h2>
+    <p>
+        Les métadonnées permettent de mieux comprendre une image.
+    </p>
+
+    <ul>
+        <li>Retrouver quand une photo a été prise</li>
+        <li>Analyser les réglages utilisés</li>
+        <li>Classer les photos automatiquement</li>
+        <li>Localiser une image</li>
+    </ul>
+</section>
+
+<section>
+    <h2>📊 Tableau des données EXIF</h2>
+
+    <table border="1">
+        <tr>
+            <th>Information</th>
+            <th>Description</th>
+            <th>Utilité</th>
+        </tr>
+        <tr>
+            <td>Date</td>
+            <td>Date de la prise de vue</td>
+            <td>Classer les photos</td>
+        </tr>
+        <tr>
+            <td>ISO</td>
+            <td>Sensibilité du capteur</td>
+            <td>Comprendre la luminosité</td>
+        </tr>
+        <tr>
+            <td>Ouverture</td>
+            <td>Quantité de lumière</td>
+            <td>Gérer la profondeur</td>
+        </tr>
+        <tr>
+            <td>GPS</td>
+            <td>Localisation</td>
+            <td>Géolocalisation</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>🐍 Lecture des métadonnées avec Python</h2>
+
+    <p>
+        On peut lire les métadonnées EXIF avec Python en utilisant la bibliothèque PIL.
+    </p>
+
+    <pre>
+from PIL import Image
+from PIL.ExifTags import TAGS
+
+image = Image.open("photo.jpg")
+exif_data = image._getexif()
+
+for tag, value in exif_data.items():
+    tag_name = TAGS.get(tag, tag)
+    print(tag_name, value)
+    </pre>
+</section>
+
+<section>
+    <h2>⚠️ Limites et dangers</h2>
+    <p>
+        Les métadonnées peuvent poser des problèmes de confidentialité.
+        Par exemple, une photo publiée sur internet peut révéler la position GPS.
+    </p>
+
+    <ul>
+        <li>Risque pour la vie privée</li>
+        <li>Partage involontaire d’informations</li>
+    </ul>
+</section>
+
+        <!-- VIDÉO -->
+        <h2>Vidéo explicative</h2>
+        <div style="text-align:center;">
+            <video width="560" height="315" controls style="border: 3px solid #f5a623; border-radius:5px;">
+                <source src="video3.mp4" type="video/mp4">
+                Votre navigateur ne supporte pas la lecture vidéo.
+            </video>
+        </div>
+		
+<section>
+    <h2>✅ Conclusion</h2>
+    <p>
+        Les métadonnées EXIF sont très utiles pour analyser et organiser les images.
+        Cependant, il faut faire attention aux informations personnelles qu’elles peuvent contenir.
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 - projet snt Site sur la photographie numérique par Mahdi Blibech 2nd 6</p>
+</footer>
+
+</body>
+</html>
